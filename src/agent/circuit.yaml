@@ -1,0 +1,18 @@
+connectors:
+  Uno:
+    type: Arduino Uno
+    pinlabels: [GND, D9]
+
+  LED:
+    type: LED
+    pinlabels: [-, +]
+
+cables:
+  W1:
+    wirecount: 2
+
+connections:
+  -
+    - Uno: [GND, D9]
+    - W1: [1, 2]
+    - LED: [-, +]
